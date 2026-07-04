@@ -39,7 +39,7 @@
       <h3>📜 Active Quest Log</h3>
       <ul>
         <li>
-          <strong>[Main Quest] Project: Sara_v2</strong> <br>
+          <strong>[Main Quest] Project: Sara</strong> <br>
           <sub><i>Objective: Forge an intelligent automation framework capable of adapting to any game environment.</i></sub>
         </li>
         <br>
