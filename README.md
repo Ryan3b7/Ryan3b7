@@ -1,9 +1,8 @@
 <div align="center">
-  <!-- Banner Dinâmico Premium -->
-  <img src="https://capsule-render.vercel.app/type=waving&color=gradient&customColorList=10,20&height=180&section=header&text=RYAN%20%E2%9B%A9%EF%B8%8F&fontSize=65&fontAlignY=45&animation=twinkling" width="100%" />
+  <!-- Título animado estilo terminal (mais estável, limpo e profissional) -->
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=30&pause=1000&color=A9B1D6&center=true&vCenter=true&width=435&lines=RYAN+-+PLAYER+PROFILE;Software+Developer;Automation+Enthusiast" alt="Typing SVG" /></a>
   
   <p align="center">
-    <strong>Software Developer & Automation Enthusiast</strong><br>
     <sub><i>"No game, no life. The world is just a broken game waiting to be optimized."</i></sub>
   </p>
 </div>
@@ -12,7 +11,7 @@
 
 ## 📊 DASHBOARD OVERVIEW
 
-<table border="0">
+<table border="0" width="100%">
   <tr>
     <!-- COLUNA 1: STATUS DO JOGADOR -->
     <td width="50%" valign="top">
@@ -21,17 +20,16 @@
         <strong>CLASS:</strong> Automation Sorcerer <br>
         <strong>RANK:</strong> Developer E-Rank <i>(Leveling Up...)</i>
       </p>
-      <p>
-        <strong>HP (Energy):</strong> <img src="https://geps.dev/progress/80?dangerColor=ff5555&warningColor=ffb86c&successColor=50fa7b" alt="HP" width="60%" /><br>
-        <strong>MP (Focus):</strong> <img src="https://geps.dev/progress/95?successColor=8be9fd" alt="MP" width="60%" />
-      </p>
+      <!-- Barras de progresso estilo terminal ASCII -->
+      <code>HP (Energy): [████████░░] 80%</code><br>
+      <code>MP (Focus):&nbsp; [█████████░] 95%</code>
       <hr>
       <h4>🎮 Current Loadout (Skills)</h4>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" />
       </p>
     </td>
     <!-- COLUNA 2: MISSÕES ATIVAS -->
@@ -62,21 +60,7 @@
 ## 📈 SYSTEM ANALYTICS
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Ryan3b7&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" width="400px" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan3b7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="350px" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br>
-
-<div align="center">
-  <!-- Gif minimalista de encerramento para dar o toque de anime com elegância -->
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2NuZ3R3YWZid290bXN6cmNjd29tb3hieWxpOHR5cXA2bmNvaXFkOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/A6ZlX8fkKqCap3UkIF/giphy.gif" width="60%" style="border-radius: 6px;" />
+  <!-- Links de estatísticas simplificados para evitar bloqueio do GitHub -->
+  <img src="https://github-readme-stats.vercel.app/api?username=Ryan3b7&show_icons=true&theme=tokyonight&hide_border=true" height="150px" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan3b7&layout=compact&theme=tokyonight&hide_border=true" height="150px" />
 </div>
