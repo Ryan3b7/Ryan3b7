@@ -1,6 +1,8 @@
 <div align="center">
-  <!-- Título animado estilo terminal (mais estável, limpo e profissional) -->
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=30&pause=1000&color=A9B1D6&center=true&vCenter=true&width=435&lines=RYAN+-+PLAYER+PROFILE;Software+Developer;Automation+Enthusiast" alt="Typing SVG" /></a>
+  <!-- Título animado corrigido (novo servidor demolab) -->
+  <a href="https://github.com/Ryan3b7">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=A9B1D6&center=true&vCenter=true&width=435&lines=RYAN+-+PLAYER+PROFILE;Software+Developer;Automation+Enthusiast" alt="Typing SVG" />
+  </a>
   
   <p align="center">
     <sub><i>"No game, no life. The world is just a broken game waiting to be optimized."</i></sub>
@@ -20,9 +22,16 @@
         <strong>CLASS:</strong> Automation Sorcerer <br>
         <strong>RANK:</strong> Developer E-Rank <i>(Leveling Up...)</i>
       </p>
-      <!-- Barras de progresso estilo terminal ASCII -->
-      <code>HP (Energy): [████████░░] 80%</code><br>
-      <code>MP (Focus):&nbsp; [█████████░] 95%</code>
+      
+      <!-- Barras de progresso ANIMADAS -->
+      <p>
+        <strong>HP (Energy):</strong><br>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&pause=1500&color=50fa7b&vCenter=true&width=250&lines=Initializing...;%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91+80%25" alt="HP Bar" />
+        <br>
+        <strong>MP (Focus):</strong><br>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&pause=1500&color=8be9fd&vCenter=true&width=250&lines=Initializing...;%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91+95%25" alt="MP Bar" />
+      </p>
+      
       <hr>
       <h4>🎮 Current Loadout (Skills)</h4>
       <p>
@@ -60,7 +69,10 @@
 ## 📈 SYSTEM ANALYTICS
 
 <div align="center">
-  <!-- Links de estatísticas simplificados para evitar bloqueio do GitHub -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Ryan3b7&show_icons=true&theme=tokyonight&hide_border=true" height="150px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan3b7&layout=compact&theme=tokyonight&hide_border=true" height="150px" />
+  <!-- Correção das imagens quebradas: Sintaxe nativa do Markdown para evitar bloqueio do GitHub -->
+  
+  [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ryan3b7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/Ryan3b7)
+  
+  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan3b7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/Ryan3b7)
+  
 </div>
