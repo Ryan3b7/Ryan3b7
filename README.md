@@ -1,6 +1,5 @@
 <div align="center">
 
-# 🎮 RYAN // PLAYER PROFILE
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A9B1D6&center=true&vCenter=true&width=900&lines=Software+Developer;Automation+Sorcerer;Building+systems+that+play+to+win" alt="Typing Banner" />
 
