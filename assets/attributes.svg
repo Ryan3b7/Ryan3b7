@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 178" width="450" height="178">
+<style>.sig{font:700 13px 'Fira Code',Consolas,monospace;fill:#f0abfc} .nm{font:500 13px 'Segoe UI',Inter,Arial,sans-serif;fill:#e9d5ff} .val{font:700 12px 'Fira Code',Consolas,monospace;fill:#c4b5fd}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e1065"/><stop offset="1" stop-color="#12052a"/></linearGradient></defs>
+<rect width="450" height="178" rx="16" fill="url(#bg)"/>
+<text x="22" y="35" class="sig">HP</text><text x="66" y="35" class="nm">Energy</text>
+<rect x="170" y="23" width="220" height="14" rx="7" fill="#1a0836" stroke="#3b0f6b"/>
+<rect x="170" y="23" width="0" height="14" rx="7" fill="#f0abfc"><animate attributeName="width" from="0" to="176" dur="1.6s" begin="0.00s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<rect x="170" y="23" width="176" height="6" rx="3" fill="#fff" opacity=".18"/>
+<text x="400" y="35" class="val">80%</text><text x="22" y="71" class="sig">MP</text><text x="66" y="71" class="nm">Focus</text>
+<rect x="170" y="59" width="220" height="14" rx="7" fill="#1a0836" stroke="#3b0f6b"/>
+<rect x="170" y="59" width="0" height="14" rx="7" fill="#a78bfa"><animate attributeName="width" from="0" to="154" dur="1.6s" begin="0.25s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<rect x="170" y="59" width="154" height="6" rx="3" fill="#fff" opacity=".18"/>
+<text x="400" y="71" class="val">70%</text><text x="22" y="107" class="sig">XP</text><text x="66" y="107" class="nm">Consistency</text>
+<rect x="170" y="95" width="220" height="14" rx="7" fill="#1a0836" stroke="#3b0f6b"/>
+<rect x="170" y="95" width="0" height="14" rx="7" fill="#c4b5fd"><animate attributeName="width" from="0" to="198" dur="1.6s" begin="0.50s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<rect x="170" y="95" width="198" height="6" rx="3" fill="#fff" opacity=".18"/>
+<text x="400" y="107" class="val">90%</text><text x="22" y="143" class="sig">INT</text><text x="66" y="143" class="nm">Curiosity</text>
+<rect x="170" y="131" width="220" height="14" rx="7" fill="#1a0836" stroke="#3b0f6b"/>
+<rect x="170" y="131" width="0" height="14" rx="7" fill="#e9d5ff"><animate attributeName="width" from="0" to="220" dur="1.6s" begin="0.75s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<rect x="170" y="131" width="220" height="6" rx="3" fill="#fff" opacity=".18"/>
+<text x="400" y="143" class="val">MAX</text>
+</svg>
